@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T12:57:53.969Z",
+  "totalCues": 4,
+  "metadata": {
+    "mediaName": "32.wav",
+    "duration": 14.4,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:04,750",
+      "startSeconds": 0,
+      "endSeconds": 4.75,
+      "durationSeconds": 4.75,
+      "text": "ইন্নাল্লাহা ইউহিব্বুত তাওয়াবীনা ওয়া ইউহিব্বুল মুতাতাহহিরীন।"
+    },
+    {
+      "id": 2,
+      "start": "00:00:05,240",
+      "end": "00:00:07,590",
+      "startSeconds": 5.24,
+      "endSeconds": 7.59,
+      "durationSeconds": 2.35,
+      "text": "সূরা আল-বাকারা, আয়াত ২২২।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,440",
+      "end": "00:00:12,790",
+      "startSeconds": 8.44,
+      "endSeconds": 12.79,
+      "durationSeconds": 4.35,
+      "text": "নিশ্চয়ই আল্লাহ অধিক তওবাকারীদের ভালোবাসেন এবং যারা পবিত্রতা অর্জন করে,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:13,240",
+      "end": "00:00:14,400",
+      "startSeconds": 13.24,
+      "endSeconds": 14.4,
+      "durationSeconds": 1.16,
+      "text": "তাদেরও ভালোবাসেন।"
+    }
+  ]
+}
