@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T12:58:55.873Z",
+  "totalCues": 6,
+  "metadata": {
+    "mediaName": "34.wav",
+    "duration": 18.16,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,094",
+      "end": "00:00:04,389",
+      "startSeconds": 0.094,
+      "endSeconds": 4.389,
+      "durationSeconds": 4.295,
+      "text": "ইয়া আইয়ুহাল্লাজিনা আমানুস্তাইনু বিস্সাবরি ওয়াস সালাহ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,389",
+      "end": "00:00:06,454",
+      "startSeconds": 4.389,
+      "endSeconds": 6.454,
+      "durationSeconds": 2.065,
+      "text": "ইন্নাল্লাহা মাআস সাবিরিন।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:07,174",
+      "end": "00:00:09,244",
+      "startSeconds": 7.174,
+      "endSeconds": 9.244,
+      "durationSeconds": 2.07,
+      "text": "সুরা আল বাকারা, আয়াত ১৫৩।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:10,214",
+      "end": "00:00:12,454",
+      "startSeconds": 10.214,
+      "endSeconds": 12.454,
+      "durationSeconds": 2.24,
+      "text": "হে মুমিনগণ, তোমরা ধৈর্য ও নামাজের"
+    },
+    {
+      "id": 5,
+      "start": "00:00:12,454",
+      "end": "00:00:14,554",
+      "startSeconds": 12.454,
+      "endSeconds": 14.554,
+      "durationSeconds": 2.1,
+      "text": "মাধ্যমে সাহায্য প্রার্থনা করো,"
+    },
+    {
+      "id": 6,
+      "start": "00:00:14,554",
+      "end": "00:00:17,494",
+      "startSeconds": 14.554,
+      "endSeconds": 17.494,
+      "durationSeconds": 2.94,
+      "text": "নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সঙ্গে রয়েছেন।"
+    }
+  ]
+}
