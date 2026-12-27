@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T12:55:36.113Z",
+  "totalCues": 6,
+  "metadata": {
+    "mediaName": "30.wav",
+    "duration": 19.84,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,084",
+      "end": "00:00:03,070",
+      "startSeconds": 0.084,
+      "endSeconds": 3.07,
+      "durationSeconds": 2.986,
+      "text": "ইন্নামা সবরু ইন্দাস সাদমাতিল উলা।"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,120",
+      "end": "00:00:08,371",
+      "startSeconds": 4.12,
+      "endSeconds": 8.371,
+      "durationSeconds": 4.251,
+      "text": "রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,371",
+      "end": "00:00:09,500",
+      "startSeconds": 8.371,
+      "endSeconds": 9.5,
+      "durationSeconds": 1.129,
+      "text": "হাদিস নম্বর ১৩০২।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:10,410",
+      "end": "00:00:13,280",
+      "startSeconds": 10.41,
+      "endSeconds": 13.28,
+      "durationSeconds": 2.87,
+      "text": "প্রকৃত ধৈর্য তো বিপদের প্রথম আঘাতের সময়ই,"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,280",
+      "end": "00:00:15,911",
+      "startSeconds": 13.28,
+      "endSeconds": 15.911,
+      "durationSeconds": 2.631,
+      "text": "অর্থাৎ বিপদ আসার সঙ্গেই সঙ্গেই যে"
+    },
+    {
+      "id": 6,
+      "start": "00:00:15,911",
+      "end": "00:00:19,420",
+      "startSeconds": 15.911,
+      "endSeconds": 19.42,
+      "durationSeconds": 3.509,
+      "text": "নিজেকে সংযত রাখতে পারে, সেই প্রকৃত ধৈর্যশীল।"
+    }
+  ]
+}
