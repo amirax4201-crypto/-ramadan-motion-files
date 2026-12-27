@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T13:15:48.225Z",
+  "totalCues": 7,
+  "metadata": {
+    "mediaName": "38.wav",
+    "duration": 19.68,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,100",
+      "end": "00:00:04,542",
+      "startSeconds": 0.1,
+      "endSeconds": 4.542,
+      "durationSeconds": 4.442,
+      "text": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,542",
+      "end": "00:00:07,570",
+      "startSeconds": 4.542,
+      "endSeconds": 7.57,
+      "durationSeconds": 3.028,
+      "text": "كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,212",
+      "end": "00:00:09,792",
+      "startSeconds": 8.212,
+      "endSeconds": 9.792,
+      "durationSeconds": 1.58,
+      "text": "সূরা ইবরাহিম, আয়াত ৭।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:10,392",
+      "end": "00:00:12,579",
+      "startSeconds": 10.392,
+      "endSeconds": 12.579,
+      "durationSeconds": 2.187,
+      "text": "তোমরা যদি কৃতজ্ঞতা প্রকাশ করো তবে"
+    },
+    {
+      "id": 5,
+      "start": "00:00:12,579",
+      "end": "00:00:15,032",
+      "startSeconds": 12.579,
+      "endSeconds": 15.032,
+      "durationSeconds": 2.453,
+      "text": "আমি অবশ্যই তোমাদের আরও বাড়িয়ে দেব।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:15,312",
+      "end": "00:00:17,570",
+      "startSeconds": 15.312,
+      "endSeconds": 17.57,
+      "durationSeconds": 2.258,
+      "text": "আর যদি অকৃতজ্ঞ হও তবে নিশ্চয়ই"
+    },
+    {
+      "id": 7,
+      "start": "00:00:17,570",
+      "end": "00:00:19,452",
+      "startSeconds": 17.57,
+      "endSeconds": 19.452,
+      "durationSeconds": 1.882,
+      "text": "আমার শাস্তি অত্যন্ত কঠোর।"
+    }
+  ]
+}
