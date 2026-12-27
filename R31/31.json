@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T12:56:05.881Z",
+  "totalCues": 8,
+  "metadata": {
+    "mediaName": "31.wav",
+    "duration": 24.56,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:04,944",
+      "startSeconds": 0,
+      "endSeconds": 4.944,
+      "durationSeconds": 4.944,
+      "text": "লাইসাশ শাদীদু বিসসুরআতি, ইন্নামাশ শাদীদুল্লাযী ইয়ামলিকু"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,944",
+      "end": "00:00:06,750",
+      "startSeconds": 4.944,
+      "endSeconds": 6.75,
+      "durationSeconds": 1.806,
+      "text": "নাফসাহু ইন্দাল গাদাব।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:07,750",
+      "end": "00:00:12,630",
+      "startSeconds": 7.75,
+      "endSeconds": 12.63,
+      "durationSeconds": 4.88,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:12,630",
+      "end": "00:00:13,850",
+      "startSeconds": 12.63,
+      "endSeconds": 13.85,
+      "durationSeconds": 1.22,
+      "text": "হাদিস নম্বর ৬১১৪।"
+    },
+    {
+      "id": 5,
+      "start": "00:00:14,330",
+      "end": "00:00:16,144",
+      "startSeconds": 14.33,
+      "endSeconds": 16.144,
+      "durationSeconds": 1.814,
+      "text": "প্রকৃত শক্তিশালী সে নয়,"
+    },
+    {
+      "id": 6,
+      "start": "00:00:16,144",
+      "end": "00:00:18,510",
+      "startSeconds": 16.144,
+      "endSeconds": 18.51,
+      "durationSeconds": 2.366,
+      "text": "যে কুস্তিতে অন্যকে পরাজিত করে।"
+    },
+    {
+      "id": 7,
+      "start": "00:00:19,170",
+      "end": "00:00:21,790",
+      "startSeconds": 19.17,
+      "endSeconds": 21.79,
+      "durationSeconds": 2.62,
+      "text": "বরং প্রকৃত শক্তিশালী সেই ব্যক্তি, যে"
+    },
+    {
+      "id": 8,
+      "start": "00:00:21,790",
+      "end": "00:00:24,560",
+      "startSeconds": 21.79,
+      "endSeconds": 24.56,
+      "durationSeconds": 2.77,
+      "text": "রাগের সময় নিজেকে নিয়ন্ত্রণ করতে পারে।"
+    }
+  ]
+}
