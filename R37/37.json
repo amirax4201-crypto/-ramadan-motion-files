@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T13:00:32.090Z",
+  "totalCues": 9,
+  "metadata": {
+    "mediaName": "37.wav",
+    "duration": 24.4,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:02,960",
+      "startSeconds": 0,
+      "endSeconds": 2.96,
+      "durationSeconds": 2.96,
+      "text": "إِذَا لَمْ تَسْتَحِ فَاصْنَعْ مَا شِئْتَ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,660",
+      "end": "00:00:08,164",
+      "startSeconds": 3.66,
+      "endSeconds": 8.164,
+      "durationSeconds": 4.504,
+      "text": "রাসূলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,164",
+      "end": "00:00:09,360",
+      "startSeconds": 8.164,
+      "endSeconds": 9.36,
+      "durationSeconds": 1.196,
+      "text": "হাদিস নম্বর ৬১২০।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:09,930",
+      "end": "00:00:11,981",
+      "startSeconds": 9.93,
+      "endSeconds": 11.981,
+      "durationSeconds": 2.051,
+      "text": "যদি তোমার লজ্জা না থাকে,"
+    },
+    {
+      "id": 5,
+      "start": "00:00:11,981",
+      "end": "00:00:14,460",
+      "startSeconds": 11.981,
+      "endSeconds": 14.46,
+      "durationSeconds": 2.479,
+      "text": "তাহলে যা ইচ্ছা তাই করতে পারো।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:15,000",
+      "end": "00:00:18,374",
+      "startSeconds": 15,
+      "endSeconds": 18.374,
+      "durationSeconds": 3.374,
+      "text": "অর্থাৎ, লজ্জাশীলতা মানুষকে অন্যায় ও খারাপ"
+    },
+    {
+      "id": 7,
+      "start": "00:00:18,374",
+      "end": "00:00:19,900",
+      "startSeconds": 18.374,
+      "endSeconds": 19.9,
+      "durationSeconds": 1.526,
+      "text": "কাজ থেকে বিরত রাখে।"
+    },
+    {
+      "id": 8,
+      "start": "00:00:20,310",
+      "end": "00:00:22,839",
+      "startSeconds": 20.31,
+      "endSeconds": 22.839,
+      "durationSeconds": 2.529,
+      "text": "লজ্জাবোধ হারিয়ে ফেললে মানুষ যেকোনো অন্যায়"
+    },
+    {
+      "id": 9,
+      "start": "00:00:22,839",
+      "end": "00:00:24,250",
+      "startSeconds": 22.839,
+      "endSeconds": 24.25,
+      "durationSeconds": 1.411,
+      "text": "কাজে জড়িয়ে পড়তে পারে।"
+    }
+  ]
+}
