@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T12:59:56.153Z",
+  "totalCues": 8,
+  "metadata": {
+    "mediaName": "36.wav",
+    "duration": 21.76,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,103",
+      "end": "00:00:03,070",
+      "startSeconds": 0.103,
+      "endSeconds": 3.07,
+      "durationSeconds": 2.967,
+      "text": "وَاخْفِضْ لَهُمَا جَنَاحَ الذُّلِّ مِنَ الرَّحْمَةِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,390",
+      "end": "00:00:07,050",
+      "startSeconds": 3.39,
+      "endSeconds": 7.05,
+      "durationSeconds": 3.66,
+      "text": "وَقُل رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,240",
+      "end": "00:00:10,410",
+      "startSeconds": 8.24,
+      "endSeconds": 10.41,
+      "durationSeconds": 2.17,
+      "text": "সূরা আল-ইসরা, আয়াত ২৪।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:11,130",
+      "end": "00:00:13,762",
+      "startSeconds": 11.13,
+      "endSeconds": 13.762,
+      "durationSeconds": 2.632,
+      "text": "তুমি তাদের প্রতি দয়ার সঙ্গে বিনয়ের"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,762",
+      "end": "00:00:15,516",
+      "startSeconds": 13.762,
+      "endSeconds": 15.516,
+      "durationSeconds": 1.754,
+      "text": "ডানা নত করে দাও এবং বলো,"
+    },
+    {
+      "id": 6,
+      "start": "00:00:15,516",
+      "end": "00:00:16,320",
+      "startSeconds": 15.516,
+      "endSeconds": 16.32,
+      "durationSeconds": 0.804,
+      "text": "হে আমার রব,"
+    },
+    {
+      "id": 7,
+      "start": "00:00:17,070",
+      "end": "00:00:18,917",
+      "startSeconds": 17.07,
+      "endSeconds": 18.917,
+      "durationSeconds": 1.847,
+      "text": "তাঁদের উভয়ের প্রতি রহম করুন,"
+    },
+    {
+      "id": 8,
+      "start": "00:00:18,917",
+      "end": "00:00:21,490",
+      "startSeconds": 18.917,
+      "endSeconds": 21.49,
+      "durationSeconds": 2.573,
+      "text": "যেমন তাঁরা শৈশবে আমাকে লালন-পালন করেছেন।"
+    }
+  ]
+}
