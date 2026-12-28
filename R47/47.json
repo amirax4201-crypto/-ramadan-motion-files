@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:27:19.584Z",
+  "totalCues": 10,
+  "metadata": {
+    "mediaName": "47.wav",
+    "duration": 30,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:03,685",
+      "startSeconds": 0,
+      "endSeconds": 3.685,
+      "durationSeconds": 3.685,
+      "text": "إِنَّ اللَّهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,685",
+      "end": "00:00:05,386",
+      "startSeconds": 3.685,
+      "endSeconds": 5.386,
+      "durationSeconds": 1.701,
+      "text": "وَإِيتَاءِ ذِي الْقُرْبَىٰ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:05,736",
+      "end": "00:00:08,523",
+      "startSeconds": 5.736,
+      "endSeconds": 8.523,
+      "durationSeconds": 2.787,
+      "text": "وَيَنْهَىٰ عَنِ الْفَحْشَاءِ وَالْمُنكَرِ"
+    },
+    {
+      "id": 4,
+      "start": "00:00:08,523",
+      "end": "00:00:12,186",
+      "startSeconds": 8.523,
+      "endSeconds": 12.186,
+      "durationSeconds": 3.663,
+      "text": "وَالْبَغْيِ ۚ يَعِظُكُمْ لَعَلَّكُمْ تَذَكَّرُونَ"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,766",
+      "end": "00:00:15,776",
+      "startSeconds": 13.766,
+      "endSeconds": 15.776,
+      "durationSeconds": 2.01,
+      "text": "সূরা আন-নাহল, আয়াত ৯০।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:16,776",
+      "end": "00:00:20,796",
+      "startSeconds": 16.776,
+      "endSeconds": 20.796,
+      "durationSeconds": 4.02,
+      "text": "নিশ্চয়ই আল্লাহ ন্যায়বিচার, সদাচরণ এবং আত্মীয়স্বজনকে"
+    },
+    {
+      "id": 7,
+      "start": "00:00:20,796",
+      "end": "00:00:23,347",
+      "startSeconds": 20.796,
+      "endSeconds": 23.347,
+      "durationSeconds": 2.551,
+      "text": "দান করার নির্দেশ দেন। আর অশ্লীলতা,"
+    },
+    {
+      "id": 8,
+      "start": "00:00:23,347",
+      "end": "00:00:25,976",
+      "startSeconds": 23.347,
+      "endSeconds": 25.976,
+      "durationSeconds": 2.629,
+      "text": "অন্যায় ও সীমালঙ্ঘন করতে নিষেধ করেন।"
+    },
+    {
+      "id": 9,
+      "start": "00:00:26,306",
+      "end": "00:00:28,656",
+      "startSeconds": 26.306,
+      "endSeconds": 28.656,
+      "durationSeconds": 2.35,
+      "text": "তিনি তোমাদের উপদেশ দেন, যাতে তোমরা"
+    },
+    {
+      "id": 10,
+      "start": "00:00:28,656",
+      "end": "00:00:29,866",
+      "startSeconds": 28.656,
+      "endSeconds": 29.866,
+      "durationSeconds": 1.21,
+      "text": "শিক্ষা গ্রহণ করো।"
+    }
+  ]
+}
