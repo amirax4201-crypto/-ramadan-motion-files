@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T13:18:25.321Z",
+  "totalCues": 5,
+  "metadata": {
+    "mediaName": "41.wav",
+    "duration": 19.6,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,100",
+      "end": "00:00:02,570",
+      "startSeconds": 0.1,
+      "endSeconds": 2.57,
+      "durationSeconds": 2.47,
+      "text": "الْحَيَاءُ شُعْبَةٌ مِنَ الْإِيمَانِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,240",
+      "end": "00:00:08,140",
+      "startSeconds": 3.24,
+      "endSeconds": 8.14,
+      "durationSeconds": 4.9,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:09,000",
+      "end": "00:00:11,130",
+      "startSeconds": 9.0,
+      "endSeconds": 11.13,
+      "durationSeconds": 2.13,
+      "text": "হাদিস নম্বর ৯।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:11,560",
+      "end": "00:00:13,260",
+      "startSeconds": 11.56,
+      "endSeconds": 13.26,
+      "durationSeconds": 1.7,
+      "text": "লজ্জাশীলতা ঈমানের একটি শাখা।"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,260",
+      "end": "00:00:19,600",
+      "startSeconds": 13.26,
+      "endSeconds": 19.6,
+      "durationSeconds": 6.34,
+      "text": "অর্থাৎ, লজ্জাশীলতা একজন মুমিনের গুরুত্বপূর্ণ গুণ, যা তাকে অন্যায় ও অশোভন কাজ থেকে বিরত থাকতে সাহায্য করে।"
+    }
+  ]
+}
