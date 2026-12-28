@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T13:19:37.256Z",
+  "totalCues": 7,
+  "metadata": {
+    "mediaName": "43.wav",
+    "duration": 16.72,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:03,130",
+      "startSeconds": 0,
+      "endSeconds": 3.13,
+      "durationSeconds": 3.13,
+      "text": "وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ ۚ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,430",
+      "end": "00:00:06,000",
+      "startSeconds": 3.43,
+      "endSeconds": 6,
+      "durationSeconds": 2.57,
+      "text": "وَاللَّهُ بِمَا تَعْمَلُونَ بَصِيرٌ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:06,620",
+      "end": "00:00:08,820",
+      "startSeconds": 6.62,
+      "endSeconds": 8.82,
+      "durationSeconds": 2.2,
+      "text": "সূরা আল-হাদিদ, আয়াত ৪।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:09,350",
+      "end": "00:00:11,082",
+      "startSeconds": 9.35,
+      "endSeconds": 11.082,
+      "durationSeconds": 1.732,
+      "text": "তোমরা যেখানেই থাকো না কেন,"
+    },
+    {
+      "id": 5,
+      "start": "00:00:11,082",
+      "end": "00:00:12,680",
+      "startSeconds": 11.082,
+      "endSeconds": 12.68,
+      "durationSeconds": 1.598,
+      "text": "তিনি তোমাদের সঙ্গে আছেন।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:13,290",
+      "end": "00:00:15,047",
+      "startSeconds": 13.29,
+      "endSeconds": 15.047,
+      "durationSeconds": 1.757,
+      "text": "আর তোমরা যা কিছু করো,"
+    },
+    {
+      "id": 7,
+      "start": "00:00:15,047",
+      "end": "00:00:16,720",
+      "startSeconds": 15.047,
+      "endSeconds": 16.72,
+      "durationSeconds": 1.673,
+      "text": "আল্লাহ তা সবই দেখেন।"
+    }
+  ]
+}
