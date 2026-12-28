@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:29:01.615Z",
+  "totalCues": 6,
+  "metadata": {
+    "mediaName": "49.wav",
+    "duration": 15.6,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:03,307",
+      "startSeconds": 0,
+      "endSeconds": 3.307,
+      "durationSeconds": 3.307,
+      "text": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,307",
+      "end": "00:00:05,258",
+      "startSeconds": 3.307,
+      "endSeconds": 5.258,
+      "durationSeconds": 1.951,
+      "text": "يُغَيِّرُوا مَا بِأَنفُسِهِمْ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:06,128",
+      "end": "00:00:08,098",
+      "startSeconds": 6.128,
+      "endSeconds": 8.098,
+      "durationSeconds": 1.97,
+      "text": "সূরা আর-রা'দ, আয়াত ১১।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:08,828",
+      "end": "00:00:11,477",
+      "startSeconds": 8.828,
+      "endSeconds": 11.477,
+      "durationSeconds": 2.649,
+      "text": "নিশ্চয়ই আল্লাহ কোনো জাতির অবস্থা পরিবর্তন"
+    },
+    {
+      "id": 5,
+      "start": "00:00:11,477",
+      "end": "00:00:13,464",
+      "startSeconds": 11.477,
+      "endSeconds": 13.464,
+      "durationSeconds": 1.987,
+      "text": "করেন না, যতক্ষণ না তারা নিজেরা"
+    },
+    {
+      "id": 6,
+      "start": "00:00:13,464",
+      "end": "00:00:15,318",
+      "startSeconds": 13.464,
+      "endSeconds": 15.318,
+      "durationSeconds": 1.854,
+      "text": "নিজেদের অবস্থা পরিবর্তন করে।"
+    }
+  ]
+}
