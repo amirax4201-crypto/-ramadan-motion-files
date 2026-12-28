@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:27:51.911Z",
+  "totalCues": 6,
+  "metadata": {
+    "mediaName": "48.wav",
+    "duration": 19.76,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:01,950",
+      "startSeconds": 0,
+      "endSeconds": 1.95,
+      "durationSeconds": 1.95,
+      "text": "كُلُّ مَعْرُوفٍ صَدَقَةٌ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:02,850",
+      "end": "00:00:04,870",
+      "startSeconds": 2.85,
+      "endSeconds": 4.87,
+      "durationSeconds": 2.02,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:05,280",
+      "end": "00:00:08,240",
+      "startSeconds": 5.28,
+      "endSeconds": 8.24,
+      "durationSeconds": 2.96,
+      "text": "সহিহ বুখারি, হাদিস নম্বর ৬০২১।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:09,250",
+      "end": "00:00:11,040",
+      "startSeconds": 9.25,
+      "endSeconds": 11.04,
+      "durationSeconds": 1.79,
+      "text": "প্রতিটি ভালো কাজই সদকা।"
+    },
+    {
+      "id": 5,
+      "start": "00:00:11,590",
+      "end": "00:00:15,600",
+      "startSeconds": 11.59,
+      "endSeconds": 15.6,
+      "durationSeconds": 4.01,
+      "text": "অর্থাৎ, মানুষের উপকার করা, সুন্দর আচরণ করা এবং যেকোনো কল্যাণকর কাজের মাধ্যমেও"
+    },
+    {
+      "id": 6,
+      "start": "00:00:15,600",
+      "end": "00:00:19,760",
+      "startSeconds": 15.6,
+      "endSeconds": 19.76,
+      "durationSeconds": 4.16,
+      "text": "সদকার সওয়াব অর্জন করা যায়।"
+    }
+  ]
+}
