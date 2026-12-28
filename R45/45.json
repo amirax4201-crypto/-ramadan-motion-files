@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:25:29.943Z",
+  "totalCues": 4,
+  "metadata": {
+    "mediaName": "45.wav",
+    "duration": 9.36,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,100",
+      "end": "00:00:01,240",
+      "startSeconds": 0.1,
+      "endSeconds": 1.24,
+      "durationSeconds": 1.14,
+      "text": "رَّبِّ زِدْنِي عِلْمًا"
+    },
+    {
+      "id": 2,
+      "start": "00:00:01,240",
+      "end": "00:00:02,760",
+      "startSeconds": 1.24,
+      "endSeconds": 2.76,
+      "durationSeconds": 1.52,
+      "text": "সূরা ত্ব-হা, আয়াত ১১৪।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:02,760",
+      "end": "00:00:06,860",
+      "startSeconds": 2.76,
+      "endSeconds": 6.86,
+      "durationSeconds": 4.1,
+      "text": "হে আমার রব,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:06,860",
+      "end": "00:00:09,100",
+      "startSeconds": 6.86,
+      "endSeconds": 9.1,
+      "durationSeconds": 2.24,
+      "text": "আমার জ্ঞান বৃদ্ধি করে দিন।"
+    }
+  ]
+}
