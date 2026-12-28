@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T13:20:47.034Z",
+  "totalCues": 8,
+  "metadata": {
+    "mediaName": "44.wav",
+    "duration": 23.6,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,084",
+      "end": "00:00:02,882",
+      "startSeconds": 0.084,
+      "endSeconds": 2.882,
+      "durationSeconds": 2.798,
+      "text": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّىٰ أَكُونَ أَحَبَّ إِلَيْهِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:02,882",
+      "end": "00:00:06,854",
+      "startSeconds": 2.882,
+      "endSeconds": 6.854,
+      "durationSeconds": 3.972,
+      "text": "مِنْ وَالِدِهِ وَوَلَدِهِ وَالنَّاسِ أَجْمَعِينَ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:07,764",
+      "end": "00:00:11,774",
+      "startSeconds": 7.764,
+      "endSeconds": 11.774,
+      "durationSeconds": 4.01,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:11,774",
+      "end": "00:00:13,014",
+      "startSeconds": 11.774,
+      "endSeconds": 13.014,
+      "durationSeconds": 1.24,
+      "text": "হাদিস নম্বর ১৫।"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,544",
+      "end": "00:00:16,551",
+      "startSeconds": 13.544,
+      "endSeconds": 16.551,
+      "durationSeconds": 3.007,
+      "text": "তোমাদের কেউ ততক্ষণ পর্যন্ত পূর্ণ মুমিন"
+    },
+    {
+      "id": 6,
+      "start": "00:00:16,551",
+      "end": "00:00:18,688",
+      "startSeconds": 16.551,
+      "endSeconds": 18.688,
+      "durationSeconds": 2.137,
+      "text": "হতে পারবে না, যতক্ষণ না আমি"
+    },
+    {
+      "id": 7,
+      "start": "00:00:18,688",
+      "end": "00:00:20,112",
+      "startSeconds": 18.688,
+      "endSeconds": 20.112,
+      "durationSeconds": 1.424,
+      "text": "তার কাছে তার পিতা,"
+    },
+    {
+      "id": 8,
+      "start": "00:00:20,112",
+      "end": "00:00:23,594",
+      "startSeconds": 20.112,
+      "endSeconds": 23.594,
+      "durationSeconds": 3.482,
+      "text": "সন্তান এবং সমগ্র মানুষের চেয়ে অধিক প্রিয় হই।"
+    }
+  ]
+}
