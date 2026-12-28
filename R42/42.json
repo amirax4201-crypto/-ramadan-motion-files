@@ -1,0 +1,83 @@
+{
+  "version": "1.0",
+  "totalCues": 8,
+  "metadata": {
+    "mediaName": "42.wav",
+    "duration": 23.76,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:05,050",
+      "startSeconds": 0.0,
+      "endSeconds": 5.05,
+      "durationSeconds": 5.05,
+      "text": "قُل لَّن يُصِيبَنَا إِلَّا مَا كَتَبَ اللَّهُ لَنَا هُوَ مَوْلَانَا"
+    },
+    {
+      "id": 2,
+      "start": "00:00:06,000",
+      "end": "00:00:09,000",
+      "startSeconds": 6.0,
+      "endSeconds": 9.0,
+      "durationSeconds": 3.0,
+      "text": "وَعَلَى اللَّهِ فَلْيَتَوَكَّلِ الْمُؤْمِنُونَ"
+    },
+    {
+      "id": 3,
+      "start": "00:00:09,000",
+      "end": "00:00:11,500",
+      "startSeconds": 9.0,
+      "endSeconds": 11.5,
+      "durationSeconds": 2.5,
+      "text": "সূরা আত-তাওবা, আয়াত ৫১।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:12,300",
+      "end": "00:00:14,853",
+      "startSeconds": 12.3,
+      "endSeconds": 14.853,
+      "durationSeconds": 2.553,
+      "text": "বলুন, আল্লাহ আমাদের জন্য যা নির্ধারণ"
+    },
+    {
+      "id": 5,
+      "start": "00:00:14,853",
+      "end": "00:00:17,260",
+      "startSeconds": 14.853,
+      "endSeconds": 17.26,
+      "durationSeconds": 2.407,
+      "text": "করে রেখেছেন, তা ছাড়া অন্য কিছুই আমাদের"
+    },
+    {
+      "id": 6,
+      "start": "00:00:17,260",
+      "end": "00:00:18,500",
+      "startSeconds": 17.26,
+      "endSeconds": 18.5,
+      "durationSeconds": 1.24,
+      "text": "ওপর আপতিত হবে না।"
+    },
+    {
+      "id": 7,
+      "start": "00:00:19,000",
+      "end": "00:00:20,800",
+      "startSeconds": 19.0,
+      "endSeconds": 20.8,
+      "durationSeconds": 1.8,
+      "text": "তিনিই আমাদের অভিভাবক।"
+    },
+    {
+      "id": 8,
+      "start": "00:00:21,000",
+      "end": "00:00:23,760",
+      "startSeconds": 21.0,
+      "endSeconds": 23.76,
+      "durationSeconds": 2.76,
+      "text": "আর মুমিনদের উচিত আল্লাহর ওপরই ভরসা করা।"
+    }
+  ]
+}
