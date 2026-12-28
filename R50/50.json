@@ -1,0 +1,66 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:32:47.087Z",
+  "totalCues": 6,
+  "metadata": {
+    "mediaName": "50.wav",
+    "duration": 24.56,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:05,200",
+      "startSeconds": 0,
+      "endSeconds": 5.2,
+      "durationSeconds": 5.2,
+      "text": "مَن كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:06,200",
+      "end": "00:00:09,610",
+      "startSeconds": 6.2,
+      "endSeconds": 9.61,
+      "durationSeconds": 3.41,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:10,150",
+      "end": "00:00:12,240",
+      "startSeconds": 10.15,
+      "endSeconds": 12.24,
+      "durationSeconds": 2.09,
+      "text": "হাদিস নম্বর ৬১৩৫।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:13,170",
+      "end": "00:00:16,550",
+      "startSeconds": 13.17,
+      "endSeconds": 16.55,
+      "durationSeconds": 3.38,
+      "text": "যে ব্যক্তি আল্লাহ ও আখিরাতের দিনের প্রতি বিশ্বাস রাখে,"
+    },
+    {
+      "id": 5,
+      "start": "00:00:17,200",
+      "end": "00:00:19,160",
+      "startSeconds": 17.2,
+      "endSeconds": 19.16,
+      "durationSeconds": 1.96,
+      "text": "সে যেন তার মেহমানকে সম্মান করে।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:20,170",
+      "end": "00:00:24,560",
+      "startSeconds": 20.17,
+      "endSeconds": 24.56,
+      "durationSeconds": 4.39,
+      "text": "মেহমানের যথাযথ আপ্যায়ন করা একজন মুমিনের উত্তম চরিত্রের পরিচয়।"
+    }
+  ]
+}
