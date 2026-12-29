@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:38:11.895Z",
+  "totalCues": 5,
+  "metadata": {
+    "mediaName": "53.wav",
+    "duration": 18.24,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,052",
+      "end": "00:00:03,842",
+      "startSeconds": 0.052,
+      "endSeconds": 3.842,
+      "durationSeconds": 3.79,
+      "text": "أَحَبُّ النَّاسِ إِلَى اللَّهِ أَنفَعُهُمْ لِلنَّاسِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,502",
+      "end": "00:00:08,244",
+      "startSeconds": 4.502,
+      "endSeconds": 8.244,
+      "durationSeconds": 3.742,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:08,244",
+      "end": "00:00:10,812",
+      "startSeconds": 8.244,
+      "endSeconds": 10.812,
+      "durationSeconds": 2.568,
+      "text": "আল-মু'জামুল আওসাত, হাদিস নম্বর ৫৯৩৭।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:11,572",
+      "end": "00:00:14,509",
+      "startSeconds": 11.572,
+      "endSeconds": 14.509,
+      "durationSeconds": 2.937,
+      "text": "আল্লাহর কাছে সবচেয়ে প্রিয় মানুষ হলো সেই ব্যক্তি,"
+    },
+    {
+      "id": 5,
+      "start": "00:00:14,509",
+      "end": "00:00:18,240",
+      "startSeconds": 14.509,
+      "endSeconds": 18.24,
+      "durationSeconds": 3.731,
+      "text": "যে মানুষের সবচেয়ে বেশি উপকার করে।"
+    }
+  ]
+}
