@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:37:44.119Z",
+  "totalCues": 4,
+  "metadata": {
+    "mediaName": "52.wav",
+    "duration": 16.16,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:03,990",
+      "startSeconds": 0,
+      "endSeconds": 3.99,
+      "durationSeconds": 3.99,
+      "text": "مَن يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:05,010",
+      "end": "00:00:09,470",
+      "startSeconds": 5.01,
+      "endSeconds": 9.47,
+      "durationSeconds": 4.46,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ বুখারি, হাদিস নম্বর ৭১।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:10,570",
+      "end": "00:00:11,930",
+      "startSeconds": 10.57,
+      "endSeconds": 11.93,
+      "durationSeconds": 1.36,
+      "text": "আল্লাহ যার কল্যাণ চান,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:12,530",
+      "end": "00:00:16,160",
+      "startSeconds": 12.53,
+      "endSeconds": 16.16,
+      "durationSeconds": 3.63,
+      "text": "তাকে দ্বীনের সঠিক জ্ঞান ও গভীর উপলব্ধি দান করেন।"
+    }
+  ]
+}
