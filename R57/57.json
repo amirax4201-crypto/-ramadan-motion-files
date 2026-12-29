@@ -1,0 +1,93 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:42:54.743Z",
+  "totalCues": 9,
+  "metadata": {
+    "mediaName": "57.wav",
+    "duration": 34,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,105",
+      "end": "00:00:02,765",
+      "startSeconds": 0.105,
+      "endSeconds": 2.765,
+      "durationSeconds": 2.66,
+      "text": "مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ،"
+    },
+    {
+      "id": 2,
+      "start": "00:00:02,765",
+      "end": "00:00:05,805",
+      "startSeconds": 2.765,
+      "endSeconds": 5.805,
+      "durationSeconds": 3.04,
+      "text": "وَلَا هَمٍّ وَلَا حُزْنٍ، وَلَا أَذًى وَلَا غَمٍّ،"
+    },
+    {
+      "id": 3,
+      "start": "00:00:05,805",
+      "end": "00:00:14,150",
+      "startSeconds": 5.805,
+      "endSeconds": 14.15,
+      "durationSeconds": 8.345,
+      "text": "حَتَّى الشَّوْكَةِ يُشَاكُهَا، إِلَّا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ"
+    },
+    {
+      "id": 4,
+      "start": "00:00:15,350",
+      "end": "00:00:17,996",
+      "startSeconds": 15.35,
+      "endSeconds": 17.996,
+      "durationSeconds": 2.646,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ"
+    },
+    {
+      "id": 5,
+      "start": "00:00:17,996",
+      "end": "00:00:19,150",
+      "startSeconds": 17.996,
+      "endSeconds": 19.15,
+      "durationSeconds": 1.154,
+      "text": "বুখারি হাদিস নম্বর ৫৬৪১।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:19,150",
+      "end": "00:00:25,107",
+      "startSeconds": 19.15,
+      "endSeconds": 25.107,
+      "durationSeconds": 5.957,
+      "text": "একজন মুসলিমের জীবনে যে ক্লান্তি, অসুস্থতা, দুশ্চিন্তা,"
+    },
+    {
+      "id": 7,
+      "start": "00:00:25,107",
+      "end": "00:00:29,850",
+      "startSeconds": 25.107,
+      "endSeconds": 29.85,
+      "durationSeconds": 4.743,
+      "text": "দুঃখ, কষ্ট কিংবা সামান্য আঘাতই আসুক না কেন,"
+    },
+    {
+      "id": 8,
+      "start": "00:00:29,850",
+      "end": "00:00:32,085",
+      "startSeconds": 29.85,
+      "endSeconds": 32.085,
+      "durationSeconds": 2.235,
+      "text": "এমনকি একটি কাঁটা বিঁধলেও, আল্লাহ এর"
+    },
+    {
+      "id": 9,
+      "start": "00:00:32,085",
+      "end": "00:00:34,000",
+      "startSeconds": 32.085,
+      "endSeconds": 34,
+      "durationSeconds": 1.915,
+      "text": "মাধ্যমে তার গুনাহ মাফ করে দেন।"
+    }
+  ]
+}
