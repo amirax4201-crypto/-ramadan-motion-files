@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:44:38.247Z",
+  "totalCues": 10,
+  "metadata": {
+    "mediaName": "60.wav",
+    "duration": 33.04,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,103",
+      "end": "00:00:03,067",
+      "startSeconds": 0.103,
+      "endSeconds": 3.067,
+      "durationSeconds": 2.964,
+      "text": "مَا تَقَرَّبَ إِلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إِلَيَّ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:03,067",
+      "end": "00:00:05,423",
+      "startSeconds": 3.067,
+      "endSeconds": 5.423,
+      "durationSeconds": 2.356,
+      "text": "مِمَّا افْتَرَضْتُ عَلَيْهِ،"
+    },
+    {
+      "id": 3,
+      "start": "00:00:06,193",
+      "end": "00:00:11,533",
+      "startSeconds": 6.193,
+      "endSeconds": 11.533,
+      "durationSeconds": 5.34,
+      "text": "وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَيَّ بِالنَّوَافِلِ حَتَّىٰ أُحِبَّهُ"
+    },
+    {
+      "id": 4,
+      "start": "00:00:12,173",
+      "end": "00:00:16,385",
+      "startSeconds": 12.173,
+      "endSeconds": 16.385,
+      "durationSeconds": 4.212,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন, সহিহ"
+    },
+    {
+      "id": 5,
+      "start": "00:00:16,385",
+      "end": "00:00:18,223",
+      "startSeconds": 16.385,
+      "endSeconds": 18.223,
+      "durationSeconds": 1.838,
+      "text": "বুখারি হাদিস নম্বর ৬৫০২।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:18,913",
+      "end": "00:00:21,273",
+      "startSeconds": 18.913,
+      "endSeconds": 21.273,
+      "durationSeconds": 2.36,
+      "text": "আমার বান্দা ফরজ ইবাদতের মাধ্যমে আমার"
+    },
+    {
+      "id": 7,
+      "start": "00:00:21,273",
+      "end": "00:00:23,633",
+      "startSeconds": 21.273,
+      "endSeconds": 23.633,
+      "durationSeconds": 2.36,
+      "text": "নৈকট্য অর্জনের চেয়ে অধিক প্রিয় কোনো"
+    },
+    {
+      "id": 8,
+      "start": "00:00:23,633",
+      "end": "00:00:26,583",
+      "startSeconds": 23.633,
+      "endSeconds": 26.583,
+      "durationSeconds": 2.95,
+      "text": "আমলের মাধ্যমে আমার নৈকট্য অর্জন করতে পারে না।"
+    },
+    {
+      "id": 9,
+      "start": "00:00:26,733",
+      "end": "00:00:29,133",
+      "startSeconds": 26.733,
+      "endSeconds": 29.133,
+      "durationSeconds": 2.4,
+      "text": "আর নফল ইবাদতের মাধ্যমে সে আমার"
+    },
+    {
+      "id": 10,
+      "start": "00:00:29,133",
+      "end": "00:00:32,973",
+      "startSeconds": 29.133,
+      "endSeconds": 32.973,
+      "durationSeconds": 3.84,
+      "text": "নৈকট্য অর্জন করতে থাকে, অবশেষে আমি তাকে ভালোবাসি।"
+    }
+  ]
+}
