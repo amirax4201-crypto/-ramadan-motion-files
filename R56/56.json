@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:42:13.551Z",
+  "totalCues": 7,
+  "metadata": {
+    "mediaName": "56.wav",
+    "duration": 18.8,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,000",
+      "end": "00:00:03,630",
+      "startSeconds": 0,
+      "endSeconds": 3.63,
+      "durationSeconds": 3.63,
+      "text": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,130",
+      "end": "00:00:06,170",
+      "startSeconds": 4.13,
+      "endSeconds": 6.17,
+      "durationSeconds": 2.04,
+      "text": "সূরা আত-তালাক, আয়াত ৩।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:07,170",
+      "end": "00:00:09,501",
+      "startSeconds": 7.17,
+      "endSeconds": 9.501,
+      "durationSeconds": 2.331,
+      "text": "আর যে ব্যক্তি আল্লাহর ওপর ভরসা করে,"
+    },
+    {
+      "id": 4,
+      "start": "00:00:09,501",
+      "end": "00:00:11,100",
+      "startSeconds": 9.501,
+      "endSeconds": 11.1,
+      "durationSeconds": 1.599,
+      "text": "তার জন্য আল্লাহই যথেষ্ট।"
+    },
+    {
+      "id": 5,
+      "start": "00:00:11,880",
+      "end": "00:00:13,850",
+      "startSeconds": 11.88,
+      "endSeconds": 13.85,
+      "durationSeconds": 1.97,
+      "text": "নিশ্চয়ই আল্লাহ তাঁর ইচ্ছা পূরণ করবেন।"
+    },
+    {
+      "id": 6,
+      "start": "00:00:14,640",
+      "end": "00:00:16,966",
+      "startSeconds": 14.64,
+      "endSeconds": 16.966,
+      "durationSeconds": 2.326,
+      "text": "আল্লাহ প্রত্যেক জিনিসের জন্য একটি নির্দিষ্ট"
+    },
+    {
+      "id": 7,
+      "start": "00:00:16,966",
+      "end": "00:00:18,480",
+      "startSeconds": 16.966,
+      "endSeconds": 18.48,
+      "durationSeconds": 1.514,
+      "text": "পরিমাণ নির্ধারণ করে রেখেছেন।"
+    }
+  ]
+}
