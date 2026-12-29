@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:40:06.248Z",
+  "totalCues": 4,
+  "metadata": {
+    "mediaName": "55.wav",
+    "duration": 13.76,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,022",
+      "end": "00:00:03,422",
+      "startSeconds": 0.022,
+      "endSeconds": 3.422,
+      "durationSeconds": 3.4,
+      "text": "إِنَّ اللَّهَ جَمِيلٌ يُحِبُّ الْجَمَالَ"
+    },
+    {
+      "id": 2,
+      "start": "00:00:04,112",
+      "end": "00:00:07,281",
+      "startSeconds": 4.112,
+      "endSeconds": 7.281,
+      "durationSeconds": 3.169,
+      "text": "রাসুলুল্লাহ সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন,"
+    },
+    {
+      "id": 3,
+      "start": "00:00:07,281",
+      "end": "00:00:09,332",
+      "startSeconds": 7.281,
+      "endSeconds": 9.332,
+      "durationSeconds": 2.051,
+      "text": "সহিহ মুসলিম, হাদিস নম্বর ৯১।"
+    },
+    {
+      "id": 4,
+      "start": "00:00:10,032",
+      "end": "00:00:13,542",
+      "startSeconds": 10.032,
+      "endSeconds": 13.542,
+      "durationSeconds": 3.51,
+      "text": "নিশ্চয়ই আল্লাহ সুন্দর এবং তিনি সৌন্দর্য ভালোবাসেন।"
+    }
+  ]
+}
