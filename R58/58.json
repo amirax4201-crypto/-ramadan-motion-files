@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "generatedAt": "2026-12-14T14:51:55.848Z",
+  "totalCues": 5,
+  "metadata": {
+    "mediaName": "58.wav",
+    "duration": 16.24,
+    "language": "auto"
+  },
+  "captions": [
+    {
+      "id": 1,
+      "start": "00:00:00,165",
+      "end": "00:00:04,505",
+      "startSeconds": 0.165,
+      "endSeconds": 4.505,
+      "durationSeconds": 4.34,
+      "text": "فَإِذَا فَرَغْتَ فَانصَبْ ۝ وَإِلَىٰ رَبِّكَ فَارْغَب"
+    },
+    {
+      "id": 2,
+      "start": "00:00:05,535",
+      "end": "00:00:08,235",
+      "startSeconds": 5.535,
+      "endSeconds": 8.235,
+      "durationSeconds": 2.7,
+      "text": "সূরা আল-ইনশিরাহ, আয়াত ৭–৮।"
+    },
+    {
+      "id": 3,
+      "start": "00:00:09,115",
+      "end": "00:00:11,000",
+      "startSeconds": 9.115,
+      "endSeconds": 11,
+      "durationSeconds": 1.885,
+      "text": "অতএব, যখন তুমি অবসর পাও, তখন"
+    },
+    {
+      "id": 4,
+      "start": "00:00:11,000",
+      "end": "00:00:13,295",
+      "startSeconds": 11,
+      "endSeconds": 13.295,
+      "durationSeconds": 2.295,
+      "text": "ইবাদতে কঠোর পরিশ্রম করো। আর তোমার"
+    },
+    {
+      "id": 5,
+      "start": "00:00:13,675",
+      "end": "00:00:15,755",
+      "startSeconds": 13.675,
+      "endSeconds": 15.755,
+      "durationSeconds": 2.08,
+      "text": "রবের প্রতিই মনোনিবেশ করো।"
+    }
+  ]
+}
